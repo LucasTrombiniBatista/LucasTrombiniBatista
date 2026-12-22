@@ -3,6 +3,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucastrombinib)
 [![Portfólio](https://img.shields.io/badge/Portfólio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucastrombinibatista.github.io/)
 
+**Português** · [English](README.en.md)
+
 Oi! Sou desenvolvedor de software em Jundiaí, SP. Me formei em Análise e Desenvolvimento de Sistemas e hoje trabalho na Engenharia Digital da Motiva Rodovias. Meu dia a dia é pegar processos que tomam tempo das pessoas e transformar em automação: plugins para as ferramentas Autodesk, dashboards em Power BI e ferramentas internas.
 
 ## No que estou focado agora
@@ -23,6 +25,8 @@ Também uso bastante Power BI, Power Apps, Power Automate e Autodesk APS no trab
 
 ## Alguns projetos
 
-- [SpeakToAll](https://github.com/LucasTrombiniBatista/SpeakToAll): você fala e vira texto, em qualquer lugar. Ditado offline para Windows, sem nuvem e sem assinatura (Electron + whisper.cpp).
+- [IconApp](https://github.com/LucasTrombiniBatista/IconApp): sua área de trabalho limpa, com os apps numa pílula no topo da tela. Launcher para Windows em Tauri 2, com personagem, jogos da Steam e Epic, IA opcional, ferramentas MCP e tradução da tela.
+- [SpeakToAll](https://github.com/LucasTrombiniBatista/SpeakToAll): você fala e vira texto, em qualquer lugar. Ditado offline para Windows, sem nuvem e sem assinatura (Tauri 2 + faster-whisper).
 - [devstack](https://github.com/LucasTrombiniBatista/devstack): um kanban de estudos para quem programa. Cola o link, arrasta o card e foca.
+- [ToggleMaster — Tech Challenge FIAP](https://github.com/LucasTrombiniBatista/ToggleMaster-Tech-Challenge): arquitetura AWS para uma plataforma de feature flags, com análise do monolito e estimativa de custo (pós em DevOps e Arquitetura Cloud).
 - [Portfólio](https://lucastrombinibatista.github.io/): onde eu junto o que estou fazendo.
