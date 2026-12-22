@@ -1,7 +1,7 @@
 # Lucas Trombini B.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucastrombinib)
-[![Portfolio](https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucastrombinibatista.github.io/en/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.lusqdev.tech/en/)
 
 **English** · [Português](README.md)
 
@@ -29,4 +29,4 @@ I also use Power BI, Power Apps, Power Automate and Autodesk APS a lot at work.
 - [SpeakToAll](https://github.com/LucasTrombiniBatista/SpeakToAll): you speak and it becomes text, anywhere. Offline dictation for Windows, no cloud and no subscription (Tauri 2 + faster-whisper).
 - [devstack](https://github.com/LucasTrombiniBatista/devstack): a study Kanban for developers. Paste the link, drag the card, focus.
 - [ToggleMaster — FIAP Tech Challenge](https://github.com/LucasTrombiniBatista/ToggleMaster-Tech-Challenge): AWS architecture for a feature flags platform, with a monolith analysis and cost estimate (DevOps and Cloud Architecture graduate program).
-- [Portfolio](https://lucastrombinibatista.github.io/en/): where I put what I'm building.
+- [Portfolio](https://www.lusqdev.tech/en/): where I put what I'm building.
